@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>SabroS Minigames</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="menu" class="screen"></div>
+<div id="game" hidden><canvas id="cv"></canvas><div id="dom"></div><div id="top"></div><div id="hud"></div>
+<div id="touch"><div id="joy"><i></i></div><div id="btns"><button data-k="c"></button><button data-k="b"></button><button data-k="a"></button></div></div>
+<button id="quit">✕</button><div id="end" hidden></div></div>
+<div id="toast"></div>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="js/core.js"></script><script src="js/cards.js"></script><script src="js/words.js"></script>
+<script src="js/party.js"></script><script src="js/chase.js"></script><script src="js/parkour.js"></script><script src="js/race.js"></script>
+<script>SM.start()</script>
+</body></html>
